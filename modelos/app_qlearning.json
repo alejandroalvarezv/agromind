@@ -1,0 +1,56 @@
+{
+  "algoritmo": "Q-Learning",
+  "alpha": 0.1,
+  "gamma": 0.95,
+  "epsilon_inicial": 1.0,
+  "epsilon_min": 0.05,
+  "decaimiento": 0.995,
+  "semilla_agente": 42,
+  "episodios": 2000,
+  "esquema_estado": {
+    "orden": [
+      "fase",
+      "humedad",
+      "clima",
+      "salud",
+      "accion"
+    ],
+    "forma": [
+      3,
+      5,
+      4,
+      4,
+      4
+    ],
+    "fase": [
+      "1-30",
+      "31-60",
+      "61-90"
+    ],
+    "humedad": [
+      "0-29",
+      "30-44",
+      "45-75",
+      "76-85",
+      "86-100"
+    ],
+    "clima": [
+      "soleado",
+      "nublado",
+      "lluvia ligera",
+      "lluvia fuerte"
+    ],
+    "salud": [
+      "1-24",
+      "25-49",
+      "50-69",
+      "70-100"
+    ],
+    "accion_mm": [
+      0,
+      5,
+      10,
+      15
+    ]
+  }
+}
