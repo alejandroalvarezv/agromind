@@ -34,8 +34,9 @@ class Umbral:
 
 
 class AgenteQ:
-    def __init__(self, alpha=0.1, gamma=0.95, epsilon=1.0,
-                 epsilon_min=0.05, decaimiento=0.995, semilla=42):
+    def __init__(self, alpha=0.1, gamma=0.95, epsilon=1.0, 
+                epsilon_min=0.05, decaimiento=0.995, semilla=42):
+        self.semilla = semilla
         self.alpha = alpha
         self.gamma = gamma
         self.epsilon = epsilon
