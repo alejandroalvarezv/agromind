@@ -1,6 +1,6 @@
 {
   "algoritmo": "SARSA",
-  "alpha": 0.1,
+  "alpha": 0.2,
   "gamma": 0.95,
   "epsilon_inicial": 1.0,
   "epsilon_min": 0.05,

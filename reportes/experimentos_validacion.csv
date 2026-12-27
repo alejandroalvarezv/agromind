@@ -1,0 +1,7 @@
+algoritmo,alpha,gamma,epsilon_inicial,epsilon_min,decaimiento,semilla_agente,configuracion,recompensa,crecimiento,salud,agua,sobrevive,dias_optimos
+Q-Learning,0.1,0.95,1.0,0.05,0.995,42,inicial,475.61300000000006,172.726,99.94,368.0,1.0,82.91
+Q-Learning,0.2,0.95,1.0,0.05,0.995,42,alpha_0.2,446.36,163.9,99.7,368.65,1.0,73.98
+Q-Learning,0.1,0.95,1.0,0.05,0.998,42,decaimiento_0.998,430.89899999999994,160.65800000000002,99.94,371.05,1.0,72.38
+SARSA,0.1,0.95,1.0,0.05,0.995,42,inicial,463.85699999999997,168.834,99.94,368.4,1.0,78.93
+SARSA,0.2,0.95,1.0,0.05,0.995,42,alpha_0.2,480.07,174.08,99.94,369.3,1.0,84.24
+SARSA,0.1,0.95,1.0,0.05,0.998,42,decaimiento_0.998,477.707,173.41400000000002,99.94,369.55,1.0,83.55
